@@ -6,4 +6,4 @@ The EPIP profile is designed to be used by developers of passenger information s
 
 The NeTEx EPIP profile is available in XSD format, which can be imported into NeTEx XML editors to provide validation and support for editing EPIP-compliant NeTEx files.
 
-More information on NeTEx and tools than can be used can be found on the [NeTEx-CEN repository ](https://github.com/ITxPT/NeTEx)
+More information on NeTEx and tools than can be used can be found on the [NeTEx-CEN repository ](https://github.com/NeTEx-CEN/NeTEx)

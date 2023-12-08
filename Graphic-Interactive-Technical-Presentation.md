@@ -2,5 +2,5 @@ Ideally, all member states will provide NeTEx files according to the European Pa
 
 Browse the graphic and interactive technical presentation and download the relevant artefacts and available example [here](https://data4pt.org/NeTEx/GraphicKit/Documention_of_XSD_for_EPIP.html).
 
-[![image](https://github.com/NeTEx-CEN/NeTEx-Profile-EPIP/assets/134064791/3aaa6f1f-6b9c-4813-aafe-456d9e428f67)
-](https://data4pt.org/NeTEx/GraphicKit/Documention_of_XSD_for_EPIP.html#Link7)
+![274522268-3aaa6f1f-6b9c-4813-aafe-456d9e428f67](https://github.com/NeTEx-CEN/NeTEx-Profile-EPIP/assets/76219791/d7eaf73c-3a5c-4e0d-b499-df0d75f1a471)
+
